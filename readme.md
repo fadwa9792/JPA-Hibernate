@@ -29,6 +29,8 @@ Ce projet consiste à développer une application de gestion de réservations de
 - **ORM :** Hibernate 5.6.5.Final  
 
 ---
+## 📁 Structure du projet
+![alt text](screenshots/img0.jpg)
 
 ##  Lancement de l’Application
 
